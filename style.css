@@ -123,6 +123,7 @@ canvas {
     display: block;
     background-color: #ffffff;
     cursor: crosshair;
+    touch-action: none;
 }
 
 canvas.eraser-mode {

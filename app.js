@@ -175,11 +175,12 @@ function stopInteraction(e) {
     currentPoints = [];
 }
 
-// マウスイベントの登録
-canvas.addEventListener('mousedown', startInteraction);
-canvas.addEventListener('mousemove', interact);
-canvas.addEventListener('mouseup', stopInteraction);
-canvas.addEventListener('mouseout', stopInteraction);
+// ポインターイベントの登録（マウス・タッチ・ペンを統一的に処理）
+canvas.addEventListener('pointerdown', startInteraction);
+canvas.addEventListener('pointermove', interact);
+canvas.addEventListener('pointerup', stopInteraction);
+canvas.addEventListener('pointercancel', stopInteraction);
+canvas.addEventListener('pointerleave', stopInteraction);
 
 // ==========================================
 // 6. 消去（Eraser）ロジック
